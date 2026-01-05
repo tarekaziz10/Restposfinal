@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "burger-1",
+      "description": "Classic beef burger",
+      "imageUrl": "https://images.unsplash.com/photo-1672099260380-4ba66eead8ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiZWVmJTIwYnVyZ2VyfGVufDB8fHx8MTc2NzQzMzcxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beef burger"
+    },
+    {
+      "id": "burger-2",
+      "description": "Chicken burger",
+      "imageUrl": "https://images.unsplash.com/photo-1637710847214-f91d99669e18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGlja2VuJTIwYnVyZ2VyfGVufDB8fHx8MTc2NzM4NjU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken burger"
+    },
+    {
+      "id": "burger-3",
+      "description": "Veggie burger",
+      "imageUrl": "https://images.unsplash.com/photo-1661529515567-dcb300f41da5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx2ZWdnaWUlMjBidXJnZXJ8ZW58MHx8fHwxNzY3NDU5MTg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "veggie burger"
+    },
+    {
+      "id": "sandwich-1",
+      "description": "Club sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1550304952-9d1e3444f713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjbHViJTIwc2FuZHdpY2h8ZW58MHx8fHwxNzY3NDE2OTY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "club sandwich"
+    },
+    {
+      "id": "sandwich-2",
+      "description": "Grilled cheese sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1634598604019-7fca68ad3b8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmlsbGVkJTIwY2hlZXNlfGVufDB8fHx8MTc2NzQ2ODYzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grilled cheese"
+    },
+    {
+      "id": "drink-1",
+      "description": "Cola",
+      "imageUrl": "https://images.unsplash.com/photo-1567103472667-6898f3a79cf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzb2Z0JTIwZHJpbmt8ZW58MHx8fHwxNzY3MzY1OTAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soft drink"
+    },
+    {
+      "id": "drink-2",
+      "description": "Orange Juice",
+      "imageUrl": "https://images.unsplash.com/photo-1619241638225-14d56e47ae64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvcmFuZ2UlMjBqdWljZXxlbnwwfHx8fDE3Njc0MzIzMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "orange juice"
+    },
+    {
+      "id": "side-1",
+      "description": "French Fries",
+      "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVuY2glMjBmcmllc3xlbnwwfHx8fDE3Njc0MzM2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "french fries"
+    }
+  ]
+}
